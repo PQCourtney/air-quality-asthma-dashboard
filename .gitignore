@@ -1,0 +1,17 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary / backup files
+~$*
+*.tmp
+*.temp
+*.bak
+
+# Power BI temporary files
+*.pbix~
+*.autosave
+
+# Raw local data
+data/raw/
